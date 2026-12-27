@@ -1,0 +1,2 @@
+/*! Design and code © 2026 Alex Mishtuk. All rights reserved. */
+for(let e of document.querySelectorAll(`.step button`)){let t=e.closest(`.row`);t.classList.add(`short`),e.addEventListener(`click`,()=>{t.classList.remove(`short`),t.querySelector(`.rest a`).focus({preventScroll:!0})})}

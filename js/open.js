@@ -1,0 +1,2 @@
+/*! Design and code © 2026 Alex Mishtuk. All rights reserved. */
+import{clock as e,status as t}from"./hours.js";import{SHOP as n}from"./shop.js";const r=t(n,e(location.search)),i=r.open?`Open`:`Closed`,a=document.documentElement;for(let e of document.querySelectorAll(`[data-status]`))e.replaceChildren(i,Object.assign(document.createElement(`span`),{textContent:r.text.slice(i.length)}));for(let e of document.querySelectorAll(`[data-until]`))e.textContent=r.short;a.classList.toggle(`shut`,!r.open),a.classList.add(`timed`);
